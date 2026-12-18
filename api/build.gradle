@@ -62,8 +62,8 @@ publishing {
                 url = "https://github.com/JustHari01/HariEntity-1.21.1-Fabric-NeoForge-Port"
                 licenses {
                     license {
-                        name = "MIT License"
-                        url = "https://opensource.org/license/mit/"
+                        name = "GPL-3.0-only"
+                        url = "https://www.gnu.org/licenses/gpl-3.0.html"
                     }
                 }
                 developers {
