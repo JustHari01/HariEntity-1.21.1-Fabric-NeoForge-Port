@@ -37,7 +37,7 @@ Fabric stores this in `config/harimt.toml`; NeoForge stores it in `config/harimt
 
 This port uses code from [Async](https://github.com/AxalotLDev/Async), by AxalotL, Alchemy, Bliss, FurryMileon, Grider, and jediminer543. The source was adapted from upstream commit `a403c6ffe69b903530f671f3313c17b55ef1b1d8` on the Minecraft 1.21.1 branch. HariMT's 1.20.1 circuit-breaker behavior and entity safety defaults were also adapted for this port.
 
-The complete source is distributed under GPL-3.0-only. See [LICENSE](LICENSE). Original project: [Async](https://modrinth.com/mod/async). HariMT source: [JustHari01/HariMT-Public-Source](https://github.com/JustHari01/HariEntity-1.21.1-Fabric-NeoForge-Port).
+The complete source is distributed under GPL-3.0-only. See [LICENSE](LICENSE). Original project: [Async](https://modrinth.com/mod/async). HariMT 2.0 source: [JustHari01/HariMT-Public-Source](https://github.com/JustHari01/HariMT-Public-Source/tree/main/HariMultiThread-2.0).
 
 ## AI assistance disclosure
 
